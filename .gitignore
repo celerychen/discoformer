@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# WorkBuddy internal
+.workbuddy/
+
+# Temporary model checkpoints
+quick_test.pth
+verify_d2.pth
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyTorch cache
+*.pt
